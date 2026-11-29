@@ -1,46 +1,11 @@
 {
-  "updatedAt": "2026-11-28T16:56:25.540Z",
+  "updatedAt": "2026-11-29T01:22:14.097Z",
   "todayBrasilia": "2026-11-28",
   "timezone": "America/Sao_Paulo",
   "user": "Awerkori",
-  "totalYear": 4571,
-  "recentTotal63": 3806,
+  "totalYear": 4592,
+  "recentTotal63": 3827,
   "days": [
-    {
-      "date": "2025-11-23",
-      "contributionCount": 0,
-      "weekday": 0
-    },
-    {
-      "date": "2025-11-24",
-      "contributionCount": 0,
-      "weekday": 1
-    },
-    {
-      "date": "2025-11-25",
-      "contributionCount": 0,
-      "weekday": 2
-    },
-    {
-      "date": "2025-11-26",
-      "contributionCount": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-11-27",
-      "contributionCount": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-11-28",
-      "contributionCount": 0,
-      "weekday": 5
-    },
-    {
-      "date": "2025-11-29",
-      "contributionCount": 0,
-      "weekday": 6
-    },
     {
       "date": "2025-11-30",
       "contributionCount": 0,
@@ -1858,7 +1823,7 @@
     },
     {
       "date": "2026-11-28",
-      "contributionCount": 22,
+      "contributionCount": 43,
       "weekday": 6
     }
   ]
