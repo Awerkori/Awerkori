@@ -72,8 +72,8 @@ A coleção arquivada contém exemplos que já não correspondem à página atua
 
 ## Identidade real
 
-Repositórios públicos conferidos: project-nox-manga (Svelte), fonte-extensoes e
-anime-fonte-extensoes (Kotlin), project-nox-importer e project-nox-tracker
+Repositórios públicos conferidos: repositório web privado (Svelte), fonte-extensoes e
+anime-fonte-extensoes (Kotlin), repositório de importação privado e project-nox-tracker
 (JavaScript), repositórios de distribuição e project-nox-requests.
 Não exibir stack inferida de uma linguagem principal. Não destacar Scan Staff.
 O próprio GitHub já mostra projetos e contribuição; não duplicar esses blocos.
