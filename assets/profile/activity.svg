@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="228" viewBox="0 0 846 228" role="img" aria-labelledby="actTitle actDesc">
-  <title id="actTitle">Atividade no GitHub — 1.024 contribuições</title>
-  <desc id="actDesc">818 contribuições nas últimas 9 semanas (21 out 2026 a 22 dez 2026). Atualização periódica automática.</desc>
+  <title id="actTitle">Atividade no GitHub — 1.109 contribuições</title>
+  <desc id="actDesc">903 contribuições nas últimas 9 semanas (21 out 2026 a 22 dez 2026). Atualização periódica automática.</desc>
   <defs>
     <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0e0a17"/>
@@ -126,7 +126,7 @@
     <circle cx="4" cy="4" r="3" fill="#fbbf24"/>
     <text x="14" y="8" class="label-badge">ATIVIDADE NO GITHUB · ATUALIZAÇÃO AUTOMÁTICA</text>
     
-    <text x="0" y="44" class="big-num">1.024</text>
+    <text x="0" y="44" class="big-num">1.109</text>
     <text x="106" y="40" class="stat-sub">contribuições no último ano</text>
 
     <!-- Right Header Meta -->
@@ -461,26 +461,26 @@
       </g>
     
       <g>
-        <title>13/12/2026: 6 contribuições</title>
-        <rect x="692.60" y="146.90" width="8.74" height="21.10" rx="2" fill="url(#violetLow)" />
+        <title>13/12/2026: 31 contribuições</title>
+        <rect x="692.60" y="124.91" width="8.74" height="43.09" rx="2" fill="url(#violetMid)" />
         
       </g>
     
       <g>
-        <title>14/12/2026: 80 contribuições</title>
-        <rect x="705.14" y="98.03" width="8.74" height="69.97" rx="2" fill="url(#violetHigh)" />
+        <title>14/12/2026: 87 contribuições</title>
+        <rect x="705.14" y="94.83" width="8.74" height="73.17" rx="2" fill="url(#goldPeak)" filter="url(#glowGold)"/>
         
       </g>
     
       <g>
-        <title>15/12/2026: 32 contribuições</title>
-        <rect x="717.68" y="124.24" width="8.74" height="43.76" rx="2" fill="url(#violetMid)" />
+        <title>15/12/2026: 37 contribuições</title>
+        <rect x="717.68" y="120.98" width="8.74" height="47.02" rx="2" fill="url(#violetHigh)" />
         
       </g>
     
       <g>
-        <title>16/12/2026: 42 contribuições</title>
-        <rect x="730.22" y="117.90" width="8.74" height="50.10" rx="2" fill="url(#violetHigh)" />
+        <title>16/12/2026: 46 contribuições</title>
+        <rect x="730.22" y="115.54" width="8.74" height="52.46" rx="2" fill="url(#violetHigh)" />
         
       </g>
     
@@ -497,29 +497,29 @@
       </g>
     
       <g>
-        <title>19/12/2026: 0 contribuições</title>
-        <rect x="767.84" y="164.50" width="8.74" height="3.50" rx="2" fill="#201833" />
+        <title>19/12/2026: 4 contribuições</title>
+        <rect x="767.84" y="149.73" width="8.74" height="18.27" rx="2" fill="url(#violetLow)" />
         
       </g>
     
       <g>
-        <title>20/12/2026: 3 contribuições</title>
-        <rect x="780.38" y="151.36" width="8.74" height="16.64" rx="2" fill="url(#violetLow)" />
+        <title>20/12/2026: 13 contribuições</title>
+        <rect x="780.38" y="139.17" width="8.74" height="28.83" rx="2" fill="url(#violetMid)" />
         
       </g>
     
       <g>
-        <title>21/12/2026: 22 contribuições</title>
-        <rect x="792.92" y="131.44" width="8.74" height="36.56" rx="2" fill="url(#violetMid)" />
+        <title>21/12/2026: 26 contribuições</title>
+        <rect x="792.92" y="128.42" width="8.74" height="39.58" rx="2" fill="url(#violetMid)" />
         
       </g>
     
       <g>
-        <title>22/12/2026: 7 contribuições (Hoje)</title>
-        <rect x="805.46" y="145.63" width="8.74" height="22.37" rx="2" fill="url(#violetLow)" />
+        <title>22/12/2026: 33 contribuições (Hoje)</title>
+        <rect x="805.46" y="123.57" width="8.74" height="44.43" rx="2" fill="url(#violetMid)" />
         
-        <circle cx="809.83" cy="138.63" r="2.8" fill="#fef08a" class="pulse-dot"/>
-        <circle cx="809.83" cy="138.63" r="6" fill="none" stroke="#fbbf24" stroke-width="1.2" class="pulse-ring"/>
+        <circle cx="809.83" cy="116.57" r="2.8" fill="#fef08a" class="pulse-dot"/>
+        <circle cx="809.83" cy="116.57" r="6" fill="none" stroke="#fbbf24" stroke-width="1.2" class="pulse-ring"/>
       
       </g>
     

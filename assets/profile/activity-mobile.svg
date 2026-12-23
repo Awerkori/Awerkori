@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-labelledby="actMobileTitle">
-  <title id="actMobileTitle">Atividade no GitHub — 1.024 contribuições</title>
+  <title id="actMobileTitle">Atividade no GitHub — 1.109 contribuições</title>
   <defs>
     <linearGradient id="cardBgM" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0e0a17"/>
@@ -96,7 +96,7 @@
     <circle cx="3" cy="3" r="2.5" fill="#fbbf24"/>
     <text x="11" y="6" class="label-badge">ATIVIDADE NO GITHUB</text>
     
-    <text x="0" y="36" class="big-num">1.024</text>
+    <text x="0" y="36" class="big-num">1.109</text>
     <text x="84" y="32" class="stat-sub">no último ano</text>
 
     <text x="384" y="6" class="meta-text" text-anchor="end">5 semanas</text>
@@ -257,26 +257,26 @@
       </g>
     
       <g>
-        <title>13/12/2026: 6 contribuições</title>
-        <rect x="292.29" y="141.22" width="7.97" height="18.78" rx="1.8" fill="url(#violetLow)" />
+        <title>13/12/2026: 31 contribuições</title>
+        <rect x="292.29" y="121.45" width="7.97" height="38.55" rx="1.8" fill="url(#violetMid)" />
         
       </g>
     
       <g>
-        <title>14/12/2026: 80 contribuições</title>
-        <rect x="303.26" y="97.27" width="7.97" height="62.73" rx="1.8" fill="url(#violetHigh)" />
+        <title>14/12/2026: 87 contribuições</title>
+        <rect x="303.26" y="94.39" width="7.97" height="65.61" rx="1.8" fill="url(#goldPeak)" filter="url(#glowGoldM)"/>
         
       </g>
     
       <g>
-        <title>15/12/2026: 32 contribuições</title>
-        <rect x="314.23" y="120.84" width="7.97" height="39.16" rx="1.8" fill="url(#violetMid)" />
+        <title>15/12/2026: 37 contribuições</title>
+        <rect x="314.23" y="117.91" width="7.97" height="42.09" rx="1.8" fill="url(#violetHigh)" />
         
       </g>
     
       <g>
-        <title>16/12/2026: 42 contribuições</title>
-        <rect x="325.20" y="115.14" width="7.97" height="44.86" rx="1.8" fill="url(#violetHigh)" />
+        <title>16/12/2026: 46 contribuições</title>
+        <rect x="325.20" y="113.02" width="7.97" height="46.98" rx="1.8" fill="url(#violetHigh)" />
         
       </g>
     
@@ -293,29 +293,29 @@
       </g>
     
       <g>
-        <title>19/12/2026: 0 contribuições</title>
-        <rect x="358.11" y="156.50" width="7.97" height="3.50" rx="1.8" fill="#201833" />
+        <title>19/12/2026: 4 contribuições</title>
+        <rect x="358.11" y="143.76" width="7.97" height="16.24" rx="1.8" fill="url(#violetLow)" />
         
       </g>
     
       <g>
-        <title>20/12/2026: 3 contribuições</title>
-        <rect x="369.09" y="145.23" width="7.97" height="14.77" rx="1.8" fill="url(#violetLow)" />
+        <title>20/12/2026: 13 contribuições</title>
+        <rect x="369.09" y="134.27" width="7.97" height="25.73" rx="1.8" fill="url(#violetMid)" />
         
       </g>
     
       <g>
-        <title>21/12/2026: 22 contribuições</title>
-        <rect x="380.06" y="127.31" width="7.97" height="32.69" rx="1.8" fill="url(#violetMid)" />
+        <title>21/12/2026: 26 contribuições</title>
+        <rect x="380.06" y="124.61" width="7.97" height="35.39" rx="1.8" fill="url(#violetMid)" />
         
       </g>
     
       <g>
-        <title>22/12/2026: 7 contribuições</title>
-        <rect x="391.03" y="140.08" width="7.97" height="19.92" rx="1.8" fill="url(#violetLow)" />
+        <title>22/12/2026: 33 contribuições</title>
+        <rect x="391.03" y="120.24" width="7.97" height="39.76" rx="1.8" fill="url(#violetMid)" />
         
-        <circle cx="395.02" cy="134.08" r="2.4" fill="#fef08a" class="pulse-dot"/>
-        <circle cx="395.02" cy="134.08" r="5" fill="none" stroke="#fbbf24" stroke-width="1.2" class="pulse-ring"/>
+        <circle cx="395.02" cy="114.24" r="2.4" fill="#fef08a" class="pulse-dot"/>
+        <circle cx="395.02" cy="114.24" r="5" fill="none" stroke="#fbbf24" stroke-width="1.2" class="pulse-ring"/>
       
       </g>
     
